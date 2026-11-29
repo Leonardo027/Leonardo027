@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Leonardo%20Cantelle&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%2C%20Web%20%26%20Hardware&descAlignY=60&descSize=17" alt="Leonardo Cantelle Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Leonardo Borges Cantelle — Computer Science Student" width="100%" />
 </div>
 
 <p align="center">
